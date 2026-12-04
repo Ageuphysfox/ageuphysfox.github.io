@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ageuphysfox.corretor",
+        "sha256_cert_fingerprints": ["E8:BF:EF:53:AE:E5:54:0D:E8:08:E9:96:EF:68:40:2A:AC:06:B8:7D:CF:4E:01:CF:AE:CB:BD:9B:D7:7A:0F:EC"]
+      }
+    }]
